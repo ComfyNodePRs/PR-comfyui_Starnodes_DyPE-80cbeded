@@ -1,0 +1,9 @@
+# ComfyUI Star DyPE Requirements
+# Most dependencies should already be available in ComfyUI
+
+torch>=2.0.0
+numpy>=1.20.0
+
+# Note: ComfyUI already includes these, but listed for reference:
+# - comfy (ComfyUI core)
+# - folder_paths (ComfyUI utilities)
